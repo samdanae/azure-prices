@@ -1,0 +1,1110 @@
+{
+	"updated": "2026-11-26",
+	"trackingSince": "2026-11-26",
+	"currency": "USD",
+	"regions": [
+		"eastus",
+		"westeurope",
+		"australiaeast",
+		"newzealandnorth"
+	],
+	"services": [
+		{
+			"name": "Virtual Machines",
+			"meters": 12832
+		},
+		{
+			"name": "Azure App Service",
+			"meters": 473
+		},
+		{
+			"name": "SQL Database",
+			"meters": 1286
+		},
+		{
+			"name": "Storage",
+			"meters": 5189
+		},
+		{
+			"name": "Functions",
+			"meters": 50
+		},
+		{
+			"name": "Azure Container Apps",
+			"meters": 64
+		},
+		{
+			"name": "Azure Kubernetes Service",
+			"meters": 44
+		},
+		{
+			"name": "Azure Cosmos DB",
+			"meters": 429
+		}
+	],
+	"meters": 20367,
+	"days": [],
+	"moves": [],
+	"effectiveByDay": [
+		{
+			"date": "2026-11-01",
+			"count": 599
+		},
+		{
+			"date": "2026-10-01",
+			"count": 656
+		}
+	],
+	"recentlyEffective": [
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series",
+			"sku": "D64ps v7",
+			"meter": "D64ps v7",
+			"unit": "1 Hour",
+			"price": 4.54,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Windows",
+			"sku": "standard_DC32s_v3",
+			"meter": "DC32s_v3",
+			"unit": "1 Hour",
+			"price": 5.312,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series Windows",
+			"sku": "E8ps v7",
+			"meter": "E8ps v7",
+			"unit": "1 Hour",
+			"price": 1.113,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series Windows",
+			"sku": "M32ps v4",
+			"meter": "M32ps v4",
+			"unit": "1 Hour",
+			"price": 6.005,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Windows",
+			"sku": "standard_DC8s_v3",
+			"meter": "DC8s_v3",
+			"unit": "1 Hour",
+			"price": 1.328,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Windows",
+			"sku": "standard_DC24s_v3",
+			"meter": "DC24s_v3",
+			"unit": "1 Hour",
+			"price": 3.984,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series Windows",
+			"sku": "D2ps v7",
+			"meter": "D2ps v7",
+			"unit": "1 Hour",
+			"price": 0.234,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series",
+			"sku": "M16ps v4",
+			"meter": "M16ps v4",
+			"unit": "1 Hour",
+			"price": 2.267,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series",
+			"sku": "M8ps v4",
+			"meter": "M8ps v4",
+			"unit": "1 Hour",
+			"price": 1.133,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series Windows",
+			"sku": "D48ps v7",
+			"meter": "D48ps v7",
+			"unit": "1 Hour",
+			"price": 5.613,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_DC2ds_v3",
+			"meter": "DC2ds_v3",
+			"unit": "1 Hour",
+			"price": 0.376,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series Windows",
+			"sku": "D32ps v7",
+			"meter": "D32ps v7",
+			"unit": "1 Hour",
+			"price": 3.742,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Linux",
+			"sku": "standard_DC32ds_v3",
+			"meter": "DC32ds_v3",
+			"unit": "1 Hour",
+			"price": 4.544,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Eavdsv7 Series Windows",
+			"sku": "E160avdsv7",
+			"meter": "E160avdsv7",
+			"unit": "1 Hour",
+			"price": 25.58,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Davdsv7 Series Windows",
+			"sku": "D160avdsv7",
+			"meter": "D160avdsv7",
+			"unit": "1 Hour",
+			"price": 18.816,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Linux",
+			"sku": "standard_D24ds_v3",
+			"meter": "DC24ds_v3",
+			"unit": "1 Hour",
+			"price": 3.408,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series Windows",
+			"sku": "M48ps v4",
+			"meter": "M48ps v4",
+			"unit": "1 Hour",
+			"price": 9.008,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series",
+			"sku": "E32ps v7",
+			"meter": "E32ps v7",
+			"unit": "1 Hour",
+			"price": 2.979,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series",
+			"sku": "M2ps v4",
+			"meter": "M2ps v4",
+			"unit": "1 Hour",
+			"price": 0.283,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series",
+			"sku": "D16pls v7",
+			"meter": "D16pls v7",
+			"unit": "1 Hour",
+			"price": 1.005,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series Windows",
+			"sku": "E48ps v7",
+			"meter": "E48ps v7",
+			"unit": "1 Hour",
+			"price": 6.677,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series",
+			"sku": "D32ps v7",
+			"meter": "D32ps v7",
+			"unit": "1 Hour",
+			"price": 2.27,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Davdsv7 Series",
+			"sku": "D96avdsv7",
+			"meter": "D96avdsv7",
+			"unit": "1 Hour",
+			"price": 6.874,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Eavdsv7 Series Linux",
+			"sku": "E48avdsv7",
+			"meter": "E48avdsv7",
+			"unit": "1 Hour",
+			"price": 5.466,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Linux",
+			"sku": "standard_DC24s_v3",
+			"meter": "DC24s_v3",
+			"unit": "1 Hour",
+			"price": 2.88,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Windows",
+			"sku": "standard_DC4s_v3",
+			"meter": "DC4s_v3",
+			"unit": "1 Hour",
+			"price": 0.664,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Eavdsv7 Series Windows",
+			"sku": "E48avdsv7",
+			"meter": "E48avdsv7",
+			"unit": "1 Hour",
+			"price": 7.674,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_DC48ds_v3",
+			"meter": "DC48ds_v3",
+			"unit": "1 Hour",
+			"price": 9.024,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series",
+			"sku": "M4ps v4",
+			"meter": "M4ps v4",
+			"unit": "1 Hour",
+			"price": 0.567,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series DedicatedHost",
+			"sku": "DCdsv3 Type1",
+			"meter": "DCdsv3 Type1",
+			"unit": "1 Hour",
+			"price": 7.498,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series Windows",
+			"sku": "D128ps v7",
+			"meter": "D128ps v7",
+			"unit": "1 Hour",
+			"price": 14.968,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpsv4 Series Windows",
+			"sku": "M8ps v4",
+			"meter": "M8ps v4",
+			"unit": "1 Hour",
+			"price": 1.501,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series Windows",
+			"sku": "D8pls v7",
+			"meter": "D8pls v7",
+			"unit": "1 Hour",
+			"price": 0.871,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Linux",
+			"sku": "standard_DC48ds_v3",
+			"meter": "DC48ds_v3",
+			"unit": "1 Hour",
+			"price": 6.816,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_DC16ds_v3",
+			"meter": "DC16ds_v3",
+			"unit": "1 Hour",
+			"price": 3.008,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series Windows",
+			"sku": "D16pls v7",
+			"meter": "D16pls v7",
+			"unit": "1 Hour",
+			"price": 1.741,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series Windows",
+			"sku": "D96ps v7",
+			"meter": "D96ps v7",
+			"unit": "1 Hour",
+			"price": 11.226,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series Windows",
+			"sku": "E16ps v7",
+			"meter": "E16ps v7",
+			"unit": "1 Hour",
+			"price": 2.226,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series",
+			"sku": "E128ps v7",
+			"meter": "E128ps v7",
+			"unit": "1 Hour",
+			"price": 11.917,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Davdsv7 Series Windows",
+			"sku": "D48avdsv7",
+			"meter": "D48avdsv7",
+			"unit": "1 Hour",
+			"price": 5.645,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Linux",
+			"sku": "standard_DC48s_v3",
+			"meter": "DC48s_v3",
+			"unit": "1 Hour",
+			"price": 5.76,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series",
+			"sku": "D1pls v7",
+			"meter": "D1pls v7",
+			"unit": "1 Hour",
+			"price": 0.0628,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series",
+			"sku": "E64ps v7",
+			"meter": "E64ps v7",
+			"unit": "1 Hour",
+			"price": 5.959,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series Windows",
+			"sku": "E1ps v7",
+			"meter": "E1ps v7",
+			"unit": "1 Hour",
+			"price": 0.139,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Linux",
+			"sku": "standard_DC2ds_v3",
+			"meter": "DC2ds_v3",
+			"unit": "1 Hour",
+			"price": 0.284,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series Windows",
+			"sku": "D1pls v7",
+			"meter": "D1pls v7",
+			"unit": "1 Hour",
+			"price": 0.109,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_D24ds_v3",
+			"meter": "DC24ds_v3",
+			"unit": "1 Hour",
+			"price": 4.512,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series Windows",
+			"sku": "D32pls v7",
+			"meter": "D32pls v7",
+			"unit": "1 Hour",
+			"price": 3.482,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series",
+			"sku": "D48ps v7",
+			"meter": "D48ps v7",
+			"unit": "1 Hour",
+			"price": 3.405,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_DC4ds_v3",
+			"meter": "DC4ds_v3",
+			"unit": "1 Hour",
+			"price": 0.752,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series",
+			"sku": "D64pls v7",
+			"meter": "D64pls v7",
+			"unit": "1 Hour",
+			"price": 4.02,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Linux",
+			"sku": "standard_DC1ds_v3",
+			"meter": "DC1ds_v3",
+			"unit": "1 Hour",
+			"price": 0.142,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Linux",
+			"sku": "standard_DC8s_v3",
+			"meter": "DC8s_v3",
+			"unit": "1 Hour",
+			"price": 0.96,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dpsv7 Series",
+			"sku": "D8ps v7",
+			"meter": "D8ps v7",
+			"unit": "1 Hour",
+			"price": 0.567,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Mpdsv4 Series",
+			"sku": "M128pds v4",
+			"meter": "M128pds v4",
+			"unit": "1 Hour",
+			"price": 26.337,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series",
+			"sku": "D2pls v7",
+			"meter": "D2pls v7",
+			"unit": "1 Hour",
+			"price": 0.126,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Dplsv7 Series",
+			"sku": "D48pls v7",
+			"meter": "D48pls v7",
+			"unit": "1 Hour",
+			"price": 3.015,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCdsv3 Series Windows",
+			"sku": "standard_DC1ds_v3",
+			"meter": "DC1ds_v3",
+			"unit": "1 Hour",
+			"price": 0.188,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "DCsv3 Series Linux",
+			"sku": "standard_DC16s_v3",
+			"meter": "DC16s_v3",
+			"unit": "1 Hour",
+			"price": 1.92,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "australiaeast",
+			"product": "Virtual Machines Epsv7 Series Windows",
+			"sku": "E128ps v7",
+			"meter": "E128ps v7",
+			"unit": "1 Hour",
+			"price": 17.805,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure App Service",
+			"region": "australiaeast",
+			"product": "Geo-redundancy in Azure App Service",
+			"sku": "Standard",
+			"meter": "Standard App",
+			"unit": "1/Month",
+			"price": 9.16,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure App Service",
+			"region": "eastus",
+			"product": "Geo-redundancy in Azure App Service",
+			"sku": "Standard",
+			"meter": "Standard App",
+			"unit": "1/Month",
+			"price": 6.32,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure App Service",
+			"region": "newzealandnorth",
+			"product": "Geo-redundancy in Azure App Service",
+			"sku": "Standard",
+			"meter": "Standard App",
+			"unit": "1/Month",
+			"price": 6.32,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure App Service",
+			"region": "westeurope",
+			"product": "Geo-redundancy in Azure App Service",
+			"sku": "Standard",
+			"meter": "Standard App",
+			"unit": "1/Month",
+			"price": 9.04,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "Blob Features",
+			"sku": "Public Endpoint Standard",
+			"meter": "Public Endpoint Standard Hour Enabled",
+			"unit": "1",
+			"price": 0.1015,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Data Processed",
+			"unit": "1 GB",
+			"price": 0.004,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo TPS Provisioned",
+			"unit": "1/Month",
+			"price": 87,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Account Enabled",
+			"unit": "1/Month",
+			"price": 20,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo Bandwidth Provisioned (gbps)",
+			"unit": "1/Month",
+			"price": 87,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Hour Enabled",
+			"unit": "1",
+			"price": 0.725,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "australiaeast",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Turbo LRS Data Stored",
+			"unit": "1 GB/Month",
+			"price": 0.1595,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "Blob Features",
+			"sku": "Public Endpoint Standard",
+			"meter": "Public Endpoint Standard Hour Enabled",
+			"unit": "1",
+			"price": 0.07,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Data Processed",
+			"unit": "1 GB",
+			"price": 0.004,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Account Enabled",
+			"unit": "1/Month",
+			"price": 20,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Hour Enabled",
+			"unit": "1",
+			"price": 0.5,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo TPS Provisioned",
+			"unit": "1/Month",
+			"price": 60,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo Bandwidth Provisioned (gbps)",
+			"unit": "1/Month",
+			"price": 60,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "eastus",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Turbo LRS Data Stored",
+			"unit": "1 GB/Month",
+			"price": 0.11,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Data Processed",
+			"unit": "1 GB",
+			"price": 0.004,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Account Enabled",
+			"unit": "1/Month",
+			"price": 20,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Turbo LRS Data Stored",
+			"unit": "1 GB/Month",
+			"price": 0.161975,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Hour Enabled",
+			"unit": "1",
+			"price": 0.73625,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Blob Features",
+			"sku": "Public Endpoint Standard",
+			"meter": "Public Endpoint Standard Hour Enabled",
+			"unit": "1",
+			"price": 0.103075,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "Blob Features",
+			"sku": "Public Endpoint Standard",
+			"meter": "Public Endpoint Standard Hour Enabled",
+			"unit": "1",
+			"price": 0.1001,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo TPS Provisioned",
+			"unit": "1/Month",
+			"price": 85.8,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Account Enabled",
+			"unit": "1/Month",
+			"price": 20,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Hour Enabled",
+			"unit": "1",
+			"price": 0.715,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo Bandwidth Provisioned (gbps)",
+			"unit": "1/Month",
+			"price": 85.8,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "General Block Blob v2",
+			"sku": "Turbo LRS",
+			"meter": "Turbo LRS Data Stored",
+			"unit": "1 GB/Month",
+			"price": 0.1573,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "westeurope",
+			"product": "Blob Features",
+			"sku": "Private Endpoint Premium",
+			"meter": "Private Endpoint Premium Data Processed",
+			"unit": "1 GB",
+			"price": 0.004,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Premium SSD Managed Disks",
+			"sku": "Confidential Compute Encryption LRS",
+			"meter": "Confidential Compute Encryption LRS Provisioned Capacity",
+			"unit": "1 GiB/Hour",
+			"price": 0.00003,
+			"effective": "2026-10-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "australiaeast",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Management Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "australiaeast",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Private Endpoint",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "australiaeast",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Planned Maintenance Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "newzealandnorth",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Planned Maintenance Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "newzealandnorth",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Management Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "newzealandnorth",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Private Endpoint",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "westeurope",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Private Endpoint",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "westeurope",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Management Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Container Apps",
+			"region": "westeurope",
+			"product": "Azure Container Apps",
+			"sku": "Environment",
+			"meter": "Environment Planned Maintenance Hour",
+			"unit": "1 Hour",
+			"price": 0.1,
+			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Kubernetes Service",
+			"region": "australiaeast",
+			"product": "Azure Kubernetes Service",
+			"sku": "FreeTierInfrastructureCost",
+			"meter": "FreeTierInfrastructureCost Uptime SLA",
+			"unit": "1 Hour",
+			"price": 0.05,
+			"effective": "2026-10-01"
+		},
+		{
+			"service": "Azure Kubernetes Service",
+			"region": "eastus",
+			"product": "Azure Kubernetes Service",
+			"sku": "FreeTierInfrastructureCost",
+			"meter": "FreeTierInfrastructureCost Uptime SLA",
+			"unit": "1 Hour",
+			"price": 0.05,
+			"effective": "2026-10-01"
+		},
+		{
+			"service": "Azure Kubernetes Service",
+			"region": "newzealandnorth",
+			"product": "Azure Kubernetes Service",
+			"sku": "FreeTierInfrastructureCost",
+			"meter": "FreeTierInfrastructureCost Uptime SLA",
+			"unit": "1 Hour",
+			"price": 0.05,
+			"effective": "2026-10-01"
+		},
+		{
+			"service": "Azure Kubernetes Service",
+			"region": "westeurope",
+			"product": "Azure Kubernetes Service",
+			"sku": "FreeTierInfrastructureCost",
+			"meter": "FreeTierInfrastructureCost Uptime SLA",
+			"unit": "1 Hour",
+			"price": 0.05,
+			"effective": "2026-10-01"
+		},
+		{
+			"service": "Azure Cosmos DB",
+			"region": "eastus",
+			"product": "Azure Backup for Cosmos DB",
+			"sku": "External Restore",
+			"meter": "External Restore Data Restore",
+			"unit": "1 GB",
+			"price": 0.15,
+			"effective": "2026-10-01"
+		}
+	]
+}
