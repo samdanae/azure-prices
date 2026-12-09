@@ -1,0 +1,64 @@
+{
+	"date": "2026-12-09",
+	"up": [],
+	"down": [],
+	"added": [
+		{
+			"k": "eastus|4962eb59-495e-5c57-8996-1d9f9f38204f|DZH318Z0BPJH/01Q7|0",
+			"service": "Azure Cosmos DB",
+			"region": "eastus",
+			"product": "Azure Cosmos DB",
+			"sku": "Text Embedding Generations",
+			"meter": "Text Embedding Generations 1M Tokens",
+			"unit": "1M",
+			"price": 0.12,
+			"effective": "2026-12-01"
+		},
+		{
+			"k": "eastus|67d8f62d-6c92-57d9-8e35-322046f7ca1b|DZH318Z09PP6/007K|0",
+			"service": "Virtual Machines",
+			"region": "eastus",
+			"product": "Test-DCadsv5-series Linux",
+			"sku": "FastPricingTestSku1",
+			"meter": "FastPricingTestSku1",
+			"unit": "1 Hour",
+			"price": 0.88,
+			"effective": "2026-12-01"
+		},
+		{
+			"k": "eastus|91ef1aa3-fe32-5445-9041-25f7f017496c|DZH318Z0BPJH/01Q4|0",
+			"service": "Azure Cosmos DB",
+			"region": "eastus",
+			"product": "Azure Cosmos DB",
+			"sku": "Image Embedding Generations",
+			"meter": "Image Embedding Generations 1M Tokens",
+			"unit": "1M",
+			"price": 0.4,
+			"effective": "2026-12-01"
+		}
+	],
+	"retired": [
+		{
+			"k": "eastus|a0512762-6726-59f4-a485-4fd63fc49e59|DZH318Z0V5ZT/0062|0",
+			"service": "Virtual Machines",
+			"region": "eastus",
+			"product": "Virtual Machines Ddsv7-series Linux",
+			"sku": "Standard_D96ds_v7",
+			"meter": "Standard_D96ds_v7",
+			"unit": "1 Hour",
+			"price": 7.832,
+			"effective": "2026-05-01"
+		},
+		{
+			"k": "eastus|cb3ffb36-f993-59cb-b241-a7994242ef10|DZH318Z0CGR8/00CB|0",
+			"service": "Virtual Machines",
+			"region": "eastus",
+			"product": "Virtual Machines HBSv2 Series",
+			"sku": "Standard_HB120-32rs_v2",
+			"meter": "HB120-32rs v2",
+			"unit": "1 Hour",
+			"price": 3.6,
+			"effective": "2022-03-01"
+		}
+	]
+}

@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-08",
+	"updated": "2026-12-09",
 	"trackingSince": "2026-11-26",
 	"currency": "USD",
 	"regions": [
@@ -11,7 +11,7 @@
 	"services": [
 		{
 			"name": "Virtual Machines",
-			"meters": 12876
+			"meters": 12875
 		},
 		{
 			"name": "Azure App Service",
@@ -39,10 +39,10 @@
 		},
 		{
 			"name": "Azure Cosmos DB",
-			"meters": 429
+			"meters": 431
 		}
 	],
-	"meters": 20419,
+	"meters": 20420,
 	"days": [
 		{
 			"date": "2026-12-02",
@@ -50,6 +50,13 @@
 			"down": 4,
 			"added": 52,
 			"retired": 0
+		},
+		{
+			"date": "2026-12-09",
+			"up": 0,
+			"down": 0,
+			"added": 3,
+			"retired": 2
 		}
 	],
 	"moves": [
@@ -525,7 +532,7 @@
 	"effectiveByDay": [
 		{
 			"date": "2026-12-01",
-			"count": 176
+			"count": 179
 		},
 		{
 			"date": "2026-11-01",
@@ -836,6 +843,16 @@
 		{
 			"service": "Virtual Machines",
 			"region": "eastus",
+			"product": "Test-DCadsv5-series Linux",
+			"sku": "FastPricingTestSku1",
+			"meter": "FastPricingTestSku1",
+			"unit": "1 Hour",
+			"price": 0.88,
+			"effective": "2026-12-01"
+		},
+		{
+			"service": "Virtual Machines",
+			"region": "eastus",
 			"product": "Virtual Machines Msv4 Medium Memory series Linux",
 			"sku": "Standard_M32ls_v4",
 			"meter": "Standard_M32ls_v4",
@@ -1121,16 +1138,6 @@
 			"meter": "Standard_M16bds_v4",
 			"unit": "1 Hour",
 			"price": 2.3447,
-			"effective": "2026-12-01"
-		},
-		{
-			"service": "Virtual Machines",
-			"region": "eastus",
-			"product": "Virtual Machines Mdsv4 Medium Memory Series Linux",
-			"sku": "Standard_M48lds_v4",
-			"meter": "Standard_M48lds_v4",
-			"unit": "1 Hour",
-			"price": 6.5685,
 			"effective": "2026-12-01"
 		},
 		{
@@ -1602,6 +1609,26 @@
 			"unit": "1 Hour",
 			"price": 0.1,
 			"effective": "2026-11-01"
+		},
+		{
+			"service": "Azure Cosmos DB",
+			"region": "eastus",
+			"product": "Azure Cosmos DB",
+			"sku": "Text Embedding Generations",
+			"meter": "Text Embedding Generations 1M Tokens",
+			"unit": "1M",
+			"price": 0.12,
+			"effective": "2026-12-01"
+		},
+		{
+			"service": "Azure Cosmos DB",
+			"region": "eastus",
+			"product": "Azure Cosmos DB",
+			"sku": "Image Embedding Generations",
+			"meter": "Image Embedding Generations 1M Tokens",
+			"unit": "1M",
+			"price": 0.4,
+			"effective": "2026-12-01"
 		}
 	]
 }
