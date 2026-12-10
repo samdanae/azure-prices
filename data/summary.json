@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-09",
+	"updated": "2026-12-10",
 	"trackingSince": "2026-11-26",
 	"currency": "USD",
 	"regions": [
@@ -11,7 +11,7 @@
 	"services": [
 		{
 			"name": "Virtual Machines",
-			"meters": 12875
+			"meters": 12877
 		},
 		{
 			"name": "Azure App Service",
@@ -42,7 +42,7 @@
 			"meters": 431
 		}
 	],
-	"meters": 20420,
+	"meters": 20422,
 	"days": [
 		{
 			"date": "2026-12-02",
@@ -57,6 +57,13 @@
 			"down": 0,
 			"added": 3,
 			"retired": 2
+		},
+		{
+			"date": "2026-12-10",
+			"up": 0,
+			"down": 0,
+			"added": 2,
+			"retired": 0
 		}
 	],
 	"moves": [

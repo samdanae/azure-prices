@@ -1,0 +1,30 @@
+{
+	"date": "2026-12-10",
+	"up": [],
+	"down": [],
+	"added": [
+		{
+			"k": "eastus|a0512762-6726-59f4-a485-4fd63fc49e59|DZH318Z0V5ZT/0062|0",
+			"service": "Virtual Machines",
+			"region": "eastus",
+			"product": "Virtual Machines Ddsv7-series Linux",
+			"sku": "Standard_D96ds_v7",
+			"meter": "Standard_D96ds_v7",
+			"unit": "1 Hour",
+			"price": 7.832,
+			"effective": "2026-05-01"
+		},
+		{
+			"k": "eastus|cb3ffb36-f993-59cb-b241-a7994242ef10|DZH318Z0CGR8/00CB|0",
+			"service": "Virtual Machines",
+			"region": "eastus",
+			"product": "Virtual Machines HBSv2 Series",
+			"sku": "Standard_HB120-32rs_v2",
+			"meter": "HB120-32rs v2",
+			"unit": "1 Hour",
+			"price": 3.6,
+			"effective": "2022-03-01"
+		}
+	],
+	"retired": []
+}
