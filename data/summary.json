@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-16",
+	"updated": "2026-12-17",
 	"trackingSince": "2026-11-26",
 	"currency": "USD",
 	"regions": [
@@ -23,7 +23,7 @@
 		},
 		{
 			"name": "Storage",
-			"meters": 5189
+			"meters": 5191
 		},
 		{
 			"name": "Functions",
@@ -42,7 +42,7 @@
 			"meters": 431
 		}
 	],
-	"meters": 20422,
+	"meters": 20424,
 	"days": [
 		{
 			"date": "2026-12-02",
@@ -70,6 +70,13 @@
 			"up": 0,
 			"down": 18,
 			"added": 0,
+			"retired": 0
+		},
+		{
+			"date": "2026-12-17",
+			"up": 0,
+			"down": 0,
+			"added": 2,
 			"retired": 0
 		}
 	],
@@ -780,7 +787,7 @@
 	"effectiveByDay": [
 		{
 			"date": "2026-12-01",
-			"count": 161
+			"count": 163
 		},
 		{
 			"date": "2026-11-01",
@@ -1427,6 +1434,26 @@
 			"unit": "1/Month",
 			"price": 9.04,
 			"effective": "2026-11-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo TPS Provisioned",
+			"unit": "1/Month",
+			"price": 85.2,
+			"effective": "2026-12-01"
+		},
+		{
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo Bandwidth Provisioned (gbps)",
+			"unit": "1/Month",
+			"price": 85.2,
+			"effective": "2026-12-01"
 		},
 		{
 			"service": "Storage",

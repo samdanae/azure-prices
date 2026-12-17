@@ -1,0 +1,30 @@
+{
+	"date": "2026-12-17",
+	"up": [],
+	"down": [],
+	"added": [
+		{
+			"k": "newzealandnorth|5311aa6b-5185-ab2d-a589-7096c7687ab8|DZH318Z0BZ26/009X|0",
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo TPS Provisioned",
+			"unit": "1/Month",
+			"price": 85.2,
+			"effective": "2026-12-01"
+		},
+		{
+			"k": "newzealandnorth|aaf39a62-a21d-8684-6885-a61b6e88816c|DZH318Z0BZ26/009X|0",
+			"service": "Storage",
+			"region": "newzealandnorth",
+			"product": "Storage - Bandwidth",
+			"sku": "Turbo",
+			"meter": "Turbo Bandwidth Provisioned (gbps)",
+			"unit": "1/Month",
+			"price": 85.2,
+			"effective": "2026-12-01"
+		}
+	],
+	"retired": []
+}
